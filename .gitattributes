@@ -1,0 +1,6 @@
+*.bat  -text
+*.cs   text
+*.md   text
+*.sh   text eol=lf
+*.dll  binary
+*.exe  binary

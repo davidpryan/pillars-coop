@@ -1,0 +1,10 @@
+bin/
+obj/
+out/
+*.log
+SharedPointer.ini
+# never commit game or loader files
+Assembly-CSharp*.dll
+UnityEngine*.dll
+BepInEx*.dll
+0Harmony*.dll
